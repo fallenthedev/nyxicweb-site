@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <radialGradient id="nw-bg" cx="0.32" cy="0.22" r="1.2">
+      <stop offset="0" stop-color="#2a2150"/>
+      <stop offset="0.5" stop-color="#16112a"/>
+      <stop offset="1" stop-color="#0a0813"/>
+    </radialGradient>
+    <linearGradient id="nw-sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="0.18" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="nw-edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8f74f0"/>
+      <stop offset="1" stop-color="#3b2a78"/>
+    </linearGradient>
+    <radialGradient id="nw-planet" cx="0.32" cy="0.26" r="0.95">
+      <stop offset="0" stop-color="#cbb8ff"/>
+      <stop offset="0.45" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#3b1d8f"/>
+    </radialGradient>
+    <linearGradient id="nw-ringB" gradientUnits="userSpaceOnUse" x1="14" y1="0" x2="114" y2="0">
+      <stop offset="0" stop-color="#7c5ad8"/>
+      <stop offset="1" stop-color="#4c2fa8"/>
+    </linearGradient>
+    <linearGradient id="nw-ringF" gradientUnits="userSpaceOnUse" x1="14" y1="0" x2="114" y2="0">
+      <stop offset="0" stop-color="#f1ebff"/>
+      <stop offset="0.55" stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#9f7cf7"/>
+    </linearGradient>
+    <radialGradient id="nw-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nw-node" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c4b5fd"/>
+    </radialGradient>
+    <radialGradient id="nw-night" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0e0724" stop-opacity="0.78"/>
+      <stop offset="0.72" stop-color="#0e0724" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#0e0724" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="nw-clip"><circle cx="64" cy="64" r="25"/></clipPath>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#nw-bg)"/>
+  <rect x="4.6" y="4.6" width="118.8" height="118.8" rx="27.4" fill="url(#nw-sheen)" stroke="url(#nw-edge)" stroke-width="1.2"/>
+  <path d="M100 23.4 Q100 27 103.6 27 Q100 27 100 30.6 Q100 27 96.4 27 Q100 27 100 23.4 Z" fill="#e4dbff" opacity="0.85"/>
+  <circle cx="27" cy="99" r="1.2" fill="#c4b5fd" opacity="0.55"/>
+  <g>
+    <circle cx="64" cy="64" r="46" fill="url(#nw-glow)"/>
+    <path d="M17.96 80.76 A49 15.5 -20 0 1 110.04 47.24" fill="none" stroke="url(#nw-ringB)" stroke-width="6.5" stroke-linecap="round"/>
+    <circle cx="97.02" cy="41.83" r="4.2" fill="url(#nw-node)" opacity="0.9"/>
+    <circle cx="64" cy="64" r="25" fill="url(#nw-planet)"/>
+    <g clip-path="url(#nw-clip)">
+      <circle cx="75" cy="73" r="29" fill="url(#nw-night)"/>
+      <path d="M110.04 47.24 A49 15.5 -20 0 1 17.96 80.76" fill="none" stroke="#0b0620" stroke-width="11.5" opacity="0.55" transform="translate(0 3.5)"/>
+    </g>
+    <circle cx="64" cy="64" r="24.4" fill="none" stroke="#e4dbff" stroke-opacity="0.22" stroke-width="1.2"/>
+    <path d="M110.04 47.24 A49 15.5 -20 0 1 17.96 80.76" fill="none" stroke="url(#nw-ringF)" stroke-width="6.5" stroke-linecap="round"/>
+    <circle cx="30.98" cy="86.17" r="6.4" fill="#0b0620" opacity="0.5"/>
+    <circle cx="30.98" cy="86.17" r="5.4" fill="url(#nw-node)"/>
+    <circle cx="29.38" cy="84.47" r="1.6" fill="#ffffff" opacity="0.75"/>
+  </g>
+</svg>

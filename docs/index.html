@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Developers — NyxicWeb</title>
+  <meta name="description" content="Build on the NyxicWeb registry: public resolution API, Nyxic Script, hosting pipeline, and open-source components.">
+  <link rel="icon" href="../assets/nyxicweb-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="nav-inner">
+    <a class="brand" href="../"><img src="../assets/nyxicweb-icon.svg" alt="NyxicWeb logo"><span><span class="w1">Nyxic</span><span class="w2">Web</span></span></a>
+    <nav class="links">
+      <a href="../browser/">Browser</a>
+      <a href="../domains/">Domains &amp; TLDs</a>
+      <a href="../hosting/">Hosting</a>
+      <a href="../pricing/">Pricing</a>
+      <a href="../docs/" class="active">Developers</a>
+      <a href="../about/">About</a>
+    </nav>
+    <a class="cta-btn" href="https://dash.nyxicweb.dev">Open Dashboard</a>
+  </div>
+</header>
+<main>
+  <div class="hero">
+    <div class="hero-inner">
+      <span class="pill">Developers</span>
+      <h1 class="hero-title">Build on the<br><span class="grad">independent web.</span></h1>
+      <p class="lede">The registry is infrastructure, not a walled garden. Resolve domains programmatically, write pages in Nyxic Script, or dig into the open-source components.</p>
+    </div>
+  </div>
+
+  <section class="block tight">
+    <div class="split">
+      <div>
+        <h3>Public resolution API</h3>
+        <p>Any application can resolve registry domains through plain HTTPS at <code>api.nyxicweb.dev</code>. No authentication required for public resolution, no SDK to install.</p>
+<pre class="codeblock"><span class="cm"># resolve a registry domain</span>
+curl https://api.nyxicweb.dev/resolve/nyxic.display
+
+<span class="cm"># → { "domain": "nyxic.display", "website_url": "...", ... }</span></pre>
+        <p>Authenticated endpoints cover domain registration, TLD creation, hosting deploys, and account management — everything the dashboard does, the API does.</p>
+      </div>
+      <div class="panel-visual"><img src="../assets/nyxicweb-icon.svg" width="160" alt=""></div>
+    </div>
+  </section>
+
+  <section class="block tight">
+    <div class="split">
+      <div class="panel-visual" style="order:1"><img src="../assets/nyxicweb-icon.svg" width="150" style="opacity:.85" alt=""></div>
+      <div style="order:2">
+        <h3>Nyxic Script (NS)</h3>
+        <p>Nyxic-network pages can use NS instead of JavaScript. Two dialects — normal and medieval — auto-detected or forced with <code>text/medieval-ns</code>. Full language: functions, closures, arithmetic, control flow, helpful errors.</p>
+<pre class="codeblock"><span class="cm"># in your hosted page</span>
+&lt;script type=<span class="str">"text/ns"</span>&gt;
+  <span class="kw">function</span> fib(n)(
+    <span class="kw">if</span> n &lt; 2 ( <span class="kw">return</span> n )
+    <span class="kw">return</span> fib(n - 1) + fib(n - 2)
+  )
+  say(fib(10))  <span class="cm"># → 55</span>
+&lt;/script&gt;</pre>
+        <p>Output goes to the console and to a <code>&lt;div id="ns-output"&gt;</code> element if your page has one. Dynamic scripts added after load are picked up automatically.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2 class="section-title">Open source</h2>
+    <p class="section-sub">The components live in the Nyxic-Labs GitHub organization — one repository per system.</p>
+    <div class="grid c3">
+      <div class="card">
+        <h3>NyxicWeb-browser</h3>
+        <p>The Electron browser — custom chrome, NS compiler, resolution layer, the works.</p>
+        <p><a href="https://github.com/Nyxic-Labs/NyxicWeb-browser">github.com/Nyxic-Labs/NyxicWeb-browser</a></p>
+      </div>
+      <div class="card">
+        <h3>NyxicWeb-api</h3>
+        <p>The registry API worker plus the full database schema — registry, hosting, auth, membership.</p>
+        <p><a href="https://github.com/Nyxic-Labs/NyxicWeb-api">github.com/Nyxic-Labs/NyxicWeb-api</a></p>
+      </div>
+      <div class="card">
+        <h3>NyxicWeb-resolver</h3>
+        <p>The edge resolution worker that answers the question "where does this domain live?"</p>
+        <p><a href="https://github.com/Nyxic-Labs/NyxicWeb-resolver">github.com/Nyxic-Labs/NyxicWeb-resolver</a></p>
+      </div>
+      <div class="card">
+        <h3>NyxicWeb-dashboard</h3>
+        <p>The user dashboard — domains, hosting, TLD creation, Patreon linking, admin tools.</p>
+        <p><a href="https://github.com/Nyxic-Labs/NyxicWeb-dashboard">github.com/Nyxic-Labs/NyxicWeb-dashboard</a></p>
+      </div>
+      <div class="card">
+        <h3>NyxicWeb-directory</h3>
+        <p>The public directory of the independent web — discovery for every registered site.</p>
+        <p><a href="https://github.com/Nyxic-Labs/NyxicWeb-directory">github.com/Nyxic-Labs/NyxicWeb-directory</a></p>
+      </div>
+      <div class="card">
+        <h3>Architecture notes</h3>
+        <p>Systems share the registry contract through vendored shared packages. Deploy targets: Cloudflare Workers for the edge, Next.js for the apps, Electron for the desktop.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="foot-inner">
+    <div>
+      <img src="../assets/nyxicweb-icon.svg" alt="">
+      <p>NyxicWeb — the independent alternative web. A product of Nyxic Labs.</p>
+    </div>
+    <div>
+      <h5>Product</h5>
+      <ul>
+        <li><a href="../browser/">Browser</a></li>
+        <li><a href="../domains/">Domains &amp; TLDs</a></li>
+        <li><a href="../hosting/">Hosting</a></li>
+        <li><a href="../pricing/">Pricing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Resources</h5>
+      <ul>
+        <li><a href="../docs/">Developers</a></li>
+        <li><a href="https://dash.nyxicweb.dev">Dashboard</a></li>
+        <li><a href="https://dir.nyxicweb.dev">Directory</a></li>
+        <li><a href="https://nyxic.display">Showcase</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Company</h5>
+      <ul>
+        <li><a href="../about/">About</a></li>
+        <li><a href="https://github.com/Nyxic-Labs">GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 Nyxic Labs. The independent alternative web.</span>
+    <span><a href="https://nyxic.display">nyxic.display</a> — see it live</span>
+  </div>
+</footer>
+</body>
+</html>

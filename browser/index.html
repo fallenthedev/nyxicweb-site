@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The NyxicWeb Browser — One browser, both webs</title>
+  <meta name="description" content="The NyxicWeb Browser natively resolves the independent web while passing conventional traffic through untouched Chromium. Tear-out tabs, deep theming, Nyxic Script.">
+  <link rel="icon" href="../assets/nyxicweb-icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="nav-inner">
+    <a class="brand" href="../"><img src="../assets/nyxicweb-icon.svg" alt="NyxicWeb logo"><span><span class="w1">Nyxic</span><span class="w2">Web</span></span></a>
+    <nav class="links">
+      <a href="../browser/" class="active">Browser</a>
+      <a href="../domains/">Domains &amp; TLDs</a>
+      <a href="../hosting/">Hosting</a>
+      <a href="../pricing/">Pricing</a>
+      <a href="../docs/">Developers</a>
+      <a href="../about/">About</a>
+    </nav>
+    <a class="cta-btn" href="https://dash.nyxicweb.dev">Open Dashboard</a>
+  </div>
+</header>
+<main>
+  <div class="hero">
+    <div class="hero-inner">
+      <span class="pill">The Browser</span>
+      <h1 class="hero-title">One browser.<br><span class="grad">Both webs.</span></h1>
+      <p class="lede">Type <code>nyxic.display</code> and it loads — really loads, in the address bar, with real TLS. Type <code>google.com</code> and it passes through untouched Chromium, identical to Chrome on the wire. No extensions, no DNS hacks, no compromises.</p>
+      <div class="actions">
+        <a class="cta-btn" href="https://github.com/Nyxic-Labs/NyxicWeb-browser">Download for Windows</a>
+      </div>
+    </div>
+  </div>
+
+  <section class="block">
+    <h2 class="section-title">A real browser, not a skin</h2>
+    <p class="section-sub">Built on Electron with a fully custom chrome — every pixel of the interface is ours, so the browser can do things mainstream browsers won't.</p>
+    <div class="grid c3">
+      <div class="card">
+        <span class="icon">✦</span>
+        <h3>Tear-out tabs</h3>
+        <p>Drag a tab out of the strip and the window follows your cursor, just like Chrome — drop it anywhere and it becomes its own window. Drag it into another window's strip to merge.</p>
+      </div>
+      <div class="card">
+        <span class="icon">✦</span>
+        <h3>Deeply customizable</h3>
+        <p>Seven categories of settings: themes (dark, midnight, light), any accent color including custom hex, tab shapes and width sliders, density, bookmark bar styles — all applying instantly.</p>
+      </div>
+      <div class="card">
+        <span class="icon">✦</span>
+        <h3>Nyxic Script (NS)</h3>
+        <p>Nyxic pages can be written in NS — a friendly language with normal and medieval dialects — compiled and executed natively by the browser. No JavaScript required.</p>
+      </div>
+      <div class="card">
+        <span class="icon">✦</span>
+        <h3>Registry-native resolution</h3>
+        <p>Registry domains resolve directly with proper TLS termination. The conventional web passes through Chromium completely untouched — no proxying, no interference.</p>
+      </div>
+      <div class="card">
+        <span class="icon">✦</span>
+        <h3>Complete internals</h3>
+        <p>Bookmarks, history, downloads, find-in-page, per-tab zoom, session restore — the full feature set, all as themed <code>nyxic://</code> internal pages that match your accent.</p>
+      </div>
+      <div class="card">
+        <span class="icon">✦</span>
+        <h3>Privacy controls</h3>
+        <p>Do Not Track and Global Privacy Control headers on every request, history recording toggle, clear-on-exit, popup controls — the settings actually do what they say.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="split">
+      <div>
+        <span class="pill">Nyxic Script</span>
+        <h3>A language for the independent web</h3>
+        <p>Nyxic pages can use NS instead of JavaScript via <code>&lt;script type="text/ns"&gt;</code>. The browser compiles it natively — with two dialects, auto-detected:</p>
+<pre class="codeblock"><span class="cm"># normal dialect</span>
+<span class="kw">function</span> greet(name)(
+  <span class="kw">return</span> <span class="str">"Hello, "</span> + name + <span class="str">"!"</span>
+)
+say(greet(username))
+
+<span class="cm"># medieval dialect</span>
+job greet(name)(
+  respond <span class="str">"Hello, "</span> joined with name joined with <span class="str">"!"</span>
+)
+announce(greet(username))</pre>
+        <p>Both produce <code>Hello, Alex!</code> — real functions, closures, control flow, helpful errors.</p>
+      </div>
+      <div class="panel-visual"><img src="../assets/nyxicweb-icon.svg" width="180" alt=""></div>
+    </div>
+  </section>
+
+  <section class="block tight">
+    <h2 class="section-title">Customization that actually ships</h2>
+    <p class="section-sub">Every one of these is a real, working setting — not a roadmap item.</p>
+    <div class="grid c3">
+      <div class="card"><h3>Appearance</h3><p>Three themes, seven accent presets plus any custom hex, toolbar density, reduce motion, bookmarks bar with three display styles.</p></div>
+      <div class="card"><h3>Tabs</h3><p>Rounded or square shape, width slider (120–300px live), favicon visibility, close-button modes, middle-click and double-click close, multi-close confirmation.</p></div>
+      <div class="card"><h3>Privacy</h3><p>History recording, DNT + GPC, popup behavior (windows / tabs / block), clear-on-exit, clear-data actions.</p></div>
+      <div class="card"><h3>Downloads</h3><p>Ask-where-to-save, custom download folder with native picker, live download shelf.</p></div>
+      <div class="card"><h3>Advanced</h3><p>Hardware acceleration toggle, smooth scrolling, custom user agent, session restore, relaunch and reset controls.</p></div>
+      <div class="card"><h3>Multi-window</h3><p>Every window is independent — its own tabs, zoom, find bar — with settings syncing live across all of them.</p></div>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="foot-inner">
+    <div>
+      <img src="../assets/nyxicweb-icon.svg" alt="">
+      <p>NyxicWeb — the independent alternative web. A product of Nyxic Labs.</p>
+    </div>
+    <div>
+      <h5>Product</h5>
+      <ul>
+        <li><a href="../browser/">Browser</a></li>
+        <li><a href="../domains/">Domains &amp; TLDs</a></li>
+        <li><a href="../hosting/">Hosting</a></li>
+        <li><a href="../pricing/">Pricing</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Resources</h5>
+      <ul>
+        <li><a href="../docs/">Developers</a></li>
+        <li><a href="https://dash.nyxicweb.dev">Dashboard</a></li>
+        <li><a href="https://dir.nyxicweb.dev">Directory</a></li>
+        <li><a href="https://nyxic.display">Showcase</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Company</h5>
+      <ul>
+        <li><a href="../about/">About</a></li>
+        <li><a href="https://github.com/Nyxic-Labs">GitHub</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 Nyxic Labs. The independent alternative web.</span>
+    <span><a href="https://nyxic.display">nyxic.display</a> — see it live</span>
+  </div>
+</footer>
+</body>
+</html>
